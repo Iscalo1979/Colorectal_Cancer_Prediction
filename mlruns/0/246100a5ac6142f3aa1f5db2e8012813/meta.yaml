@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/iscal/Documents/MLProject/Colorectal_Cancer_Prediction/mlruns/0/246100a5ac6142f3aa1f5db2e8012813/artifacts
+end_time: 1754472877488
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 246100a5ac6142f3aa1f5db2e8012813
+run_name: agreeable-hare-683
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754472866930
+status: 3
+tags: []
+user_id: iscal
